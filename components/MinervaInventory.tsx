@@ -1,3 +1,4 @@
+
 'use client'
 
 import Image from 'next/image'
@@ -48,13 +49,30 @@ function formatLocalDate(date: string) {
   }).format(new Date(date))
 }
 
+// Busca la próxima aparición del plano,
+// incluyendo ventas normales y grandes ventas.
 function findNextAppearance(
   plan: MinervaPlan,
   upcomingVisits: UpcomingVisit[],
 ) {
-  return upcomingVisits.find((visit) =>
-    plan.normalLists.includes(visit.listNumber),
-  )
+  return upcomingVisits.find((visit) => {
+    // Comprobar rotaciones normales.
+    if (plan.normalLists.includes(visit.listNumber)) {
+      return true
+    }
+
+    // Las grandes ventas incluyen las tres
+    // rotaciones normales anteriores.
+    if (visit.isBigSale) {
+      return plan.normalLists.some(
+        (list) =>
+          list >= visit.listNumber - 3 &&
+          list < visit.listNumber,
+      )
+    }
+
+    return false
+  })
 }
 
 export default function MinervaInventory({
