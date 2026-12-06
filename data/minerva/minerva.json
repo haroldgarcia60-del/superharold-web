@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-09-05T07:18:58.198Z",
+  "generatedAt": "2026-12-06T06:24:00.000Z",
   "source": {
     "project": "SH76 Companion",
-    "file": "lib/data/minerva_data.dart"
+    "file": "lib/data/minerva_data.dart",
+    "update": "SH_MINERVA_24_LISTAS_PRECIOS_v4.csv"
   },
   "stats": {
-    "plans": 172,
+    "plans": 174,
     "saleLists": 24,
     "bigSales": 6
   },
@@ -2488,6 +2489,34 @@
         19
       ],
       "image": "acuario.webp"
+    },
+    {
+      "formId": "00916661",
+      "name": "Plano: blindaje de torso de armadura de reconocimiento de la Hermandad desgastada",
+      "editorId": "Recipe_mod_armor_BOSInfantry_Lining_Torso_RadResReduce",
+      "price": 188,
+      "basePrice": 250,
+      "priceSource": "BVGO/GLOB",
+      "tierEditorId": "Econ_GoldVendor_Tier_05",
+      "tierFormId": "005A5048",
+      "normalLists": [
+        10
+      ],
+      "image": "mods.webp"
+    },
+    {
+      "formId": "00916662",
+      "name": "Plano: extremidad de armadura de reconocimiento de la Hermandad con suspensión por muelles",
+      "editorId": "Recipe_mod_armor_BOSInfantry_Lining_Limb_ThrownDamage",
+      "price": 188,
+      "basePrice": 250,
+      "priceSource": "BVGO/GLOB",
+      "tierEditorId": "Econ_GoldVendor_Tier_05",
+      "tierFormId": "005A5048",
+      "normalLists": [
+        10
+      ],
+      "image": "mods.webp"
     }
   ],
   "saleLists": [
@@ -2857,6 +2886,8 @@
         "0058961E",
         "005DF038",
         "005DF045",
+        "00916662",
+        "00916661",
         "00592F7B",
         "005E47CC",
         "005FD186",
@@ -2874,6 +2905,8 @@
         "0058961E",
         "005DF038",
         "005DF045",
+        "00916662",
+        "00916661",
         "00592F7B",
         "005E47CC",
         "005FD186",
@@ -2952,6 +2985,8 @@
         "0058961E",
         "005DF038",
         "005DF045",
+        "00916662",
+        "00916661",
         "00592F7B",
         "005E47CC",
         "005FD186",
