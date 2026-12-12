@@ -290,6 +290,30 @@ export default async function Fallout76Page() {
                 Ver Minerva →
               </p>
             </Link>
+
+            {/* MASCOTAS DE LA COMUNIDAD */}
+            <Link
+              href="/fallout-76/mascotas-comunidad"
+              className="group flex h-full flex-col rounded-2xl border border-surface-light bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:border-primary"
+            >
+              <p className="text-sm font-bold uppercase tracking-widest text-secondary">
+                Comunidad
+              </p>
+
+              <h3 className="mt-3 text-2xl font-black group-hover:text-primary">
+                🐾 Mascotas de la comunidad
+              </h3>
+
+              <p className="mt-3 leading-7 text-text-secondary">
+                Conoce a las verdaderas mascotas del Yermo,
+                comparte una fotografía de tu compañero
+                y forma parte de nuestra galería.
+              </p>
+
+              <p className="mt-auto pt-6 font-bold text-primary">
+                Ver mascotas →
+              </p>
+            </Link>
           </div>
         </div>
       </section>

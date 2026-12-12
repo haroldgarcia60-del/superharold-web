@@ -162,7 +162,32 @@ export default function LegalPage() {
   </p>
 </section>
 
-      </article>
+      <section id="mascotas-privacidad-v1">
+  <h2>Participación en mascotas de la comunidad</h2>
+
+  <p>
+    Esta iniciativa es gratuita, voluntaria y no constituye
+    un concurso ni implica premios económicos.
+  </p>
+
+  <p>
+    Los participantes conservan los derechos que les correspondan
+    sobre sus fotografías y contenidos, y autorizan únicamente
+    los usos expresamente aceptados en el formulario.
+  </p>
+
+  <p>
+    No deben enviarse fotografías de personas ni información
+    privada de terceros, domicilios u otros datos personales
+    innecesarios.
+  </p>
+
+  <p>
+    SuperHarOld podrá rechazar o retirar aportaciones que
+    incumplan estas condiciones.
+  </p>
+</section>
+</article>
 
       <nav className="mt-8 flex flex-wrap gap-5 text-sm text-amber-400">
         <Link href="/privacidad">Privacidad</Link>

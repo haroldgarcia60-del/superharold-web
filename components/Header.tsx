@@ -61,6 +61,11 @@ export default function Header() {
       description: 'Ubicación e inventario',
       href: '/fallout-76/minerva',
     },
+    {
+      label: 'Mascotas de la comunidad',
+      description: 'Las verdaderas mascotas del Yermo',
+      href: '/fallout-76/mascotas-comunidad',
+    },
   ]
 
   return (
@@ -141,7 +146,11 @@ export default function Header() {
                           key={item.href}
                           href={item.href}
                           onClick={() => setFalloutOpen(false)}
-                          className="group rounded-xl p-4 transition hover:bg-surface"
+                          className={`group rounded-xl p-4 transition hover:bg-surface ${
+                            item.href === '/fallout-76/mascotas-comunidad'
+                              ? 'col-span-2'
+                              : ''
+                          }`}
                         >
                           <p className="font-black transition group-hover:text-primary">
                             {item.label}

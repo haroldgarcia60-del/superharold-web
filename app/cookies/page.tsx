@@ -131,7 +131,29 @@ export default function LegalPage() {
   </p>
 </section>
 
-      </article>
+      <section id="mascotas-privacidad-v1">
+  <h2>Protección del formulario de mascotas</h2>
+
+  <p>
+    El formulario utiliza Cloudflare Turnstile para prevenir
+    envíos automatizados, spam y abusos.
+  </p>
+
+  <p>
+    Este servicio puede procesar información técnica del
+    navegador y del dispositivo para verificar las solicitudes.
+    Su finalidad es la seguridad, no la personalización publicitaria.
+  </p>
+
+  <p>
+    Más información en la
+    {' '}
+    <a href="https://developers.cloudflare.com/turnstile/reference/turnstile-privacy-addendum/">
+      información de privacidad de Cloudflare Turnstile
+    </a>.
+  </p>
+</section>
+</article>
 
       <nav className="mt-8 flex flex-wrap gap-5 text-sm text-amber-400">
         <Link href="/privacidad">Privacidad</Link>

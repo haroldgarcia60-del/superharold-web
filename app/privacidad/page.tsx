@@ -219,7 +219,113 @@ export default function LegalPage() {
   </p>
 </section>
 
-      </article>
+      <section id="mascotas-privacidad-v1">
+  <h2>Mascotas de la comunidad</h2>
+
+  <p>
+    La participación es voluntaria y no requiere crear una cuenta.
+    Se solicita el nick del participante, el nombre de la mascota,
+    su especie, una fotografía y, opcionalmente, su edad e historia.
+  </p>
+
+  <p>
+    Los datos se utilizan para gestionar, revisar y publicar
+    las aportaciones conforme al consentimiento del participante.
+    Los datos obligatorios son necesarios para participar.
+  </p>
+
+  <ul>
+    <li>
+      La autorización de publicación en superharold.es es necesaria
+      para participar en la galería.
+    </li>
+
+    <li>
+      La autorización para aparecer en los vídeos de SuperHarOld
+      en YouTube, incluidos vídeos monetizados, es independiente
+      y voluntaria.
+    </li>
+
+    <li>
+      Las fotografías se optimizan y se eliminan sus metadatos
+      antes de enviarlas a moderación.
+    </li>
+  </ul>
+
+  <h2>Servicios utilizados para las aportaciones</h2>
+
+  <ul>
+    <li>
+      <a href="https://discord.com/privacy">Discord</a>:
+      revisión de aportaciones en un canal privado.
+    </li>
+
+    <li>
+      <a href="https://www.sanity.io/legal/privacy">Sanity</a>:
+      almacenamiento de las aportaciones aprobadas y sus autorizaciones.
+    </li>
+
+    <li>
+      <a href="https://developers.cloudflare.com/turnstile/reference/turnstile-privacy-addendum/">
+        Cloudflare Turnstile
+      </a>:
+      prevención de bots, spam y envíos automatizados.
+    </li>
+
+    <li>
+      <a href="https://vercel.com/legal/privacy-policy">Vercel</a>:
+      alojamiento y seguridad de la plataforma.
+    </li>
+
+    <li>
+      <a href="https://policies.google.com/privacy?hl=es">YouTube</a>:
+      difusión audiovisual de las aportaciones autorizadas.
+    </li>
+  </ul>
+
+  <p>
+    El tratamiento de datos técnicos para prevenir abusos
+    se basa en el interés legítimo de proteger el servicio.
+  </p>
+
+  <p>
+    Las aportaciones aprobadas serán accesibles públicamente,
+    incluidas las fotografías alojadas en el servicio de imágenes.
+    Otros usuarios podrían realizar copias de estos contenidos.
+  </p>
+
+  <h2>Conservación y retirada de aportaciones</h2>
+
+  <p>
+    Las aportaciones aprobadas se conservarán mientras permanezcan
+    publicadas o hasta que proceda su retirada.
+  </p>
+
+  <p>
+    Las solicitudes pendientes se conservarán durante su revisión.
+    Las aportaciones rechazadas se eliminarán cuando dejen de ser
+    necesarias para resolver la solicitud o gestionar posibles
+    incidencias.
+  </p>
+
+  <p>
+    Puedes retirar cualquiera de tus autorizaciones escribiendo a
+    {' '}
+    <a href="mailto:sup3rharold@gmail.com">
+      sup3rharold@gmail.com
+    </a>.
+    La retirada no afecta a la licitud de los usos anteriores.
+  </p>
+
+  <p>
+    Si una aportación ya ha aparecido en un vídeo, se atenderá
+    la solicitud de retirada respecto de los contenidos bajo
+    nuestro control, conforme a la normativa aplicable.
+    No podemos garantizar la eliminación de copias realizadas
+    por terceros.
+  </p>
+</section>
+</article>
 
       <nav className="mt-8 flex flex-wrap gap-5 text-sm text-amber-400">
         <Link href="/privacidad">Privacidad</Link>
