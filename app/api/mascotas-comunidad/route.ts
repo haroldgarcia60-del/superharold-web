@@ -119,7 +119,7 @@ export async function POST(request: Request) {
     const form = await request.formData()
 
     // Verificacion obligatoria de Cloudflare Turnstile.
-    const turnstileSecret = process.env.TURNSTILE_SECRET_KEY
+    const turnstileSecret = process.env.TURNSTILE_SECRET_KEY?.trim()
     const turnstileToken = form.get('cf-turnstile-response')
 
     if (!turnstileSecret) {
@@ -153,7 +153,7 @@ export async function POST(request: Request) {
     }
 
     try {
-      const verificationForm = new URLSearchParams({
+      const verificationForm = JSON.stringify({
         secret: turnstileSecret,
         response: turnstileToken,
       })
@@ -162,6 +162,7 @@ export async function POST(request: Request) {
         'https://challenges.cloudflare.com/turnstile/v0/siteverify',
         {
           method: 'POST',
+          headers: {'Content-Type': 'application/json'},
           body: verificationForm,
           signal: AbortSignal.timeout(10000),
           redirect: 'error',
@@ -169,14 +170,38 @@ export async function POST(request: Request) {
         }
       )
 
+      const verification = await verificationResponse.json().catch(() => null)
+
+      const allowedCodes = [
+        'missing-input-secret',
+        'invalid-input-secret',
+        'missing-input-response',
+        'invalid-input-response',
+        'bad-request',
+        'timeout-or-duplicate',
+        'internal-error',
+      ]
+
+      const errorCodes = Array.isArray(verification?.['error-codes'])
+        ? verification['error-codes'].filter(
+            (code: unknown) =>
+              typeof code === 'string' && allowedCodes.includes(code)
+          )
+        : []
+
+      console.log(
+        'Turnstile HTTP:', verificationResponse.status,
+        'Codigos:', errorCodes.join(', ') || 'ninguno'
+      )
+
       if (!verificationResponse.ok) {
         console.error('Turnstile HTTP:', verificationResponse.status)
         return fail('No se pudo realizar la verificación.', 503)
       }
 
-      const verification = await verificationResponse.json()
+      
 
-      if (verification.success !== true) {
+      if (verification?.success !== true) {
         console.warn('Turnstile: solicitud bloqueada')
         return fail('Verificación no válida. Inténtalo nuevamente.', 403)
       }
