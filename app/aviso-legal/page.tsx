@@ -30,13 +30,11 @@ export default function LegalPage() {
         </h1>
 
         <p className="mt-3 text-sm text-zinc-400">
-          Borrador de diciembre de 2026
+          Última actualización: 12 de diciembre de 2026
         </p>
       </header>
 
-      <div className="mb-6 rounded-xl border border-amber-500/40 bg-amber-950/30 p-4 text-sm text-amber-300">
-        Documento en revisión antes de su publicación.
-      </div>
+      
 
       <article className="space-y-8 rounded-2xl border border-zinc-700 bg-zinc-900 p-6 leading-relaxed text-zinc-300 md:p-8
         [&_h2]:mb-3 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-amber-400
